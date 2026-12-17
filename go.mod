@@ -2,6 +2,8 @@ module github.com/westerlind/alfred-raindrop-search
 
 go 1.26.0
 
+toolchain go1.26.12
+
 require (
 	github.com/deanishe/awgo v0.29.0
 	golang.org/x/net v0.64.0
