@@ -30,8 +30,8 @@ You can also use this workflow to add bookmarks to [Raindrop.io](https://raindro
 - You can log out from Raindrop.io by opening Alfred and typing rlogout
 
 ## Supported macOS versions
-This workflow is compatible with macOS 11 Big Sur and newer, and doesn't have any other external requirements (other than for Firefox bookmark adding support. See a few lines above here for that).
-The reason for not supporting older versions than Big Sur is that Go 1.24 doesn't support older OS versions.
+This workflow is compatible with macOS 12 Monterey and newer, and doesn't have any other external requirements (other than for Firefox bookmark adding support. See a few lines above here for that).
+The reason for not supporting older versions than Monterey is that Go 1.26, the oldest Go version that can build this workflow, doesn't support older OS versions.
 
 ## Supported Alfred versions
 Alfred 5 is supported from version 2.0.7 onwards and is the only supported version in 3.X.
