@@ -1,15 +1,15 @@
 module github.com/westerlind/alfred-raindrop-search
 
-go 1.25.0
+go 1.24.0
 
 require (
 	github.com/deanishe/awgo v0.29.0
-	golang.org/x/net v0.55.0
+	golang.org/x/net v0.50.0
 )
 
 require (
 	github.com/magefile/mage v1.11.0 // indirect
 	go.deanishe.net/env v0.5.1 // indirect
 	go.deanishe.net/fuzzy v1.0.0 // indirect
-	golang.org/x/text v0.37.0 // indirect
+	golang.org/x/text v0.34.0 // indirect
 )
